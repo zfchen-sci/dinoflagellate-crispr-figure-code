@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use or adapt this code, please cite the bioRxiv preprint listed below."
+title: "Figure and statistical analysis code for helicase-assisted CRISPR editing of a giant dinoflagellate genome"
+type: software
+version: "1.3.0"
+date-released: 2026-08-14
+license: MIT
+repository-code: "https://github.com/zfchen-sci/dinoflagellate-crispr-figure-code"
+authors:
+  - family-names: Chen
+    given-names: Zhenfan
+preferred-citation:
+  type: article
+  title: "Helicase-assisted CRISPR editing of a giant dinoflagellate genome establishes sxtA4 as required for saxitoxin synthesis"
+  journal: bioRxiv
+  year: 2026
+  month: 12
+  date-published: 2026-12-18
+  version: "1"
+  notes: "Preprint, version 1"
+  doi: "10.64898/2026.12.13.773625"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.13.773625v1"
+  authors:
+    - family-names: Chen
+      given-names: Zhenfan
+    - family-names: Lin
+      given-names: Zhuoru
+    - family-names: Wang
+      given-names: Jinxiu
+    - family-names: Guo
+      given-names: Chang
+    - family-names: Xu
+      given-names: Chang
+    - family-names: Tang
+      given-names: Wenjiao
+    - family-names: Francoeur
+      given-names: Alexander
+    - family-names: Zhao
+      given-names: Qiyu
+    - family-names: Zhao
+      given-names: Bo
+    - family-names: Li
+      given-names: Qi
+    - family-names: Huang
+      given-names: Yuming
+    - family-names: Kong
+      given-names: Fanzhou
+    - family-names: Zhang
+      given-names: Qingchun
+    - family-names: Yan
+      given-names: Tian
+    - family-names: Lin
+      given-names: Senjie
+    - family-names: Yu
+      given-names: Rencheng

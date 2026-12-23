@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+figures/
+results/
+Source_data_*.xlsx
+Source_Data_*.xlsx
+Statistics_analysis_by_figure_*.xlsx
+.DS_Store
+Thumbs.db
